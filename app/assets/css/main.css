@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter/index.css";
+@import "@fontsource-variable/source-serif-4/index.css";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Source Serif 4 Variable", ui-serif, Georgia, "Times New Roman", serif;
+
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-2: #f9fafb;
+  --color-border: #e5e7eb;
+  --color-border-strong: #d1d5db;
+
+  --color-primary-50: #f2f6fa;
+  --color-primary-100: #e2ebf3;
+  --color-primary-200: #c0d4e5;
+  --color-primary-300: #93b5d1;
+  --color-primary-400: #5f8db8;
+  --color-primary-500: #3c6c9c;
+  --color-primary-600: #2b5480;
+  --color-primary-700: #234468;
+  --color-primary-800: #1e3855;
+  --color-primary-900: #16324f;
+  --color-primary-950: #0f2235;
+
+  --color-accent-50: #fdf9ec;
+  --color-accent-100: #f9efc8;
+  --color-accent-200: #f2dd8d;
+  --color-accent-300: #e9c653;
+  --color-accent-400: #e2b134;
+  --color-accent-500: #c99026;
+  --color-accent-600: #ab6f1e;
+  --color-accent-700: #8a521c;
+  --color-accent-800: #72421d;
+  --color-accent-900: #61371c;
+  --color-accent-950: #391e0e;
+
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-warning: #b45309;
+  --color-warning-soft: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+  --color-info: #1d4ed8;
+  --color-info-soft: #dbeafe;
+}
+
+html, body, #__nuxt {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-primary-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--color-primary-950);
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: var(--color-accent-200);
+  color: var(--color-primary-900);
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+a {
+  color: var(--color-primary-700);
+}
+a:hover {
+  color: var(--color-primary-900);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
